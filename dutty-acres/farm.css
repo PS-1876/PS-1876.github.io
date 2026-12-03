@@ -1,0 +1,33 @@
+:root {
+  --green: #236148;
+  --sky: #f6f3e9;
+  --line: #d9dfd0;
+}
+header {
+  background: #183a2d;
+  border-bottom-color: #daa351;
+}
+header img.logo {
+  width: 108px;
+  border-radius: 24px;
+}
+header p.tag {
+  color: #fff2cf;
+  font-size: 1.25rem;
+}
+nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.23em;
+}
+a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --green: #98dbad;
+    --sky: #111c17;
+    --card: #18261e;
+    --line: #344637;
+  }
+}
