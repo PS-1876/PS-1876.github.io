@@ -1,0 +1,7 @@
+{
+  "interstitialEnabled": true,
+  "rewardedDailyCap": 6,
+  "adsBackend": "admobMediation",
+  "linesURL": null,
+  "founderPackVisible": true
+}
