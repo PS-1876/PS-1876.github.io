@@ -73,74 +73,124 @@ body {
   transform: translateY(-1px);
 }
 
-/* Profile Hero */
+/* Profile Hero — Dual Brand Logos */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .profile-hero {
   text-align: center;
-  padding: 0.5rem 0.5rem 1.35rem;
+  padding: 0.15rem 0.4rem 1.35rem;
 }
 
-.avatar-ring {
-  width: 88px;
-  height: 88px;
-  margin: 0 auto 0.95rem;
-  border-radius: 50%;
-  padding: 3px;
-  background: linear-gradient(135deg, var(--green), var(--gold), var(--blue));
-  box-shadow: 0 10px 28px rgba(24, 183, 108, 0.22);
+.top-shield-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 1.05rem;
+}
+
+.top-shield-logo {
+  height: 118px;
+  width: auto;
+  display: block;
+  filter: drop-shadow(0 10px 26px rgba(24, 183, 108, 0.3));
+}
+
+.dual-logos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 185px));
+  justify-content: center;
+  align-items: start;
+  gap: 1.1rem;
+  margin: 0 auto 1.05rem;
+}
+
+.brand-showcase {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  text-decoration: none;
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.brand-showcase:hover {
+  transform: translateY(-3px);
+}
+
+.logo-frame {
+  width: 116px;
+  height: 116px;
+  border-radius: 24px;
+  padding: 2.5px;
   position: relative;
+  transition: box-shadow 0.2s ease;
 }
 
-.avatar-inner {
+.logo-frame.ps {
+  background: linear-gradient(135deg, var(--blue), var(--green));
+  box-shadow: 0 10px 28px rgba(56, 189, 248, 0.2);
+}
+
+.logo-frame.dj {
+  background: linear-gradient(135deg, var(--gold), var(--green), #ef4444);
+  box-shadow: 0 10px 28px rgba(245, 184, 46, 0.2);
+}
+
+.brand-showcase:hover .logo-frame.ps {
+  box-shadow: 0 14px 32px rgba(56, 189, 248, 0.34);
+}
+
+.brand-showcase:hover .logo-frame.dj {
+  box-shadow: 0 14px 32px rgba(245, 184, 46, 0.34);
+}
+
+.logo-inner {
   width: 100%;
   height: 100%;
-  border-radius: 50%;
-  background: linear-gradient(145deg, #101824, #0a0f17);
+  border-radius: 21.5px;
+  background: #0b1018;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
 }
 
-.avatar-inner img {
+.logo-inner img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
 }
 
-.profile-name {
-  font-size: 1.55rem;
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  margin: 0 0 0.45rem;
-  color: #ffffff;
-}
-
-.brand-tags {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.42rem;
-  margin-bottom: 0.7rem;
-}
-
-.brand-pill {
-  font-size: 0.75rem;
-  font-weight: 600;
-  padding: 0.22rem 0.65rem;
-  border-radius: 999px;
+.brand-name {
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  padding: 0.28rem 0.65rem;
+  border-radius: 12px;
   letter-spacing: 0.01em;
 }
 
-.brand-pill.ps {
-  background: rgba(56, 189, 248, 0.12);
-  color: #7dd3fc;
-  border: 1px solid rgba(56, 189, 248, 0.26);
+.brand-name.ps {
+  background: rgba(56, 189, 248, 0.13);
+  color: #bae6fd;
+  border: 1px solid rgba(56, 189, 248, 0.3);
 }
 
-.brand-pill.dj {
-  background: rgba(245, 184, 46, 0.12);
-  color: #fcd34d;
-  border: 1px solid rgba(245, 184, 46, 0.28);
+.brand-name.dj {
+  background: rgba(245, 184, 46, 0.13);
+  color: #fde68a;
+  border: 1px solid rgba(245, 184, 46, 0.32);
 }
 
 .profile-bio {
@@ -398,7 +448,73 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Standard Row Card (YouTube / Amazon) */
+/* Centered YouTube Channel Cards */
+.yt-centered-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.2rem 1.15rem 1.1rem;
+}
+
+.yt-card-logo {
+  width: 86px;
+  height: 86px;
+  border-radius: 20px;
+  padding: 2px;
+  margin-bottom: 0.72rem;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.yt-card-logo.ps {
+  background: linear-gradient(135deg, var(--blue), var(--green));
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.18);
+}
+
+.yt-card-logo.dj {
+  background: linear-gradient(135deg, var(--gold), var(--green), #ef4444);
+  box-shadow: 0 8px 20px rgba(245, 184, 46, 0.18);
+}
+
+.yt-card-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+  display: block;
+}
+
+.yt-centered-card .handle-tag {
+  margin-top: 0.16rem;
+}
+
+.yt-centered-card .card-desc {
+  margin: 0.32rem auto 0.78rem;
+  max-width: 360px;
+}
+
+.yt-watch-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #ff6b81;
+  background: rgba(255, 46, 76, 0.13);
+  border: 1px solid rgba(255, 46, 76, 0.3);
+  padding: 0.4rem 0.92rem;
+  border-radius: 999px;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.yt-centered-card:hover .yt-watch-pill {
+  background: var(--yt);
+  color: #ffffff;
+  border-color: var(--yt);
+}
+
+/* Standard Row Card (Amazon / GitHub) */
 .row-card {
   display: flex;
   align-items: center;
@@ -594,6 +710,17 @@ body {
 @media (max-width: 440px) {
   body {
     padding: 0.95rem 0.8rem 3rem;
+  }
+  .logo-frame {
+    width: 106px;
+    height: 106px;
+    border-radius: 22px;
+  }
+  .logo-inner {
+    border-radius: 19.5px;
+  }
+  .dual-logos {
+    gap: 1rem;
   }
   .app-icon {
     width: 54px;
