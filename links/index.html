@@ -80,17 +80,18 @@
 
     <div class="filter-bar" role="tablist" aria-label="Filter link categories">
       <button class="filter-pill active" type="button" data-filter="all">All</button>
-      <button class="filter-pill" type="button" data-filter="apps">App Store</button>
+      <button class="filter-pill" type="button" data-filter="jankro">JANKRO&trade; Games</button>
+      <button class="filter-pill" type="button" data-filter="apps">Apps</button>
       <button class="filter-pill" type="button" data-filter="youtube">YouTube</button>
       <button class="filter-pill" type="button" data-filter="reports">Jamaica AI</button>
       <button class="filter-pill" type="button" data-filter="amazon">Amazon Picks</button>
     </div>
 
     <main>
-      <!-- iOS App Store Section -->
-      <section class="hub-section" id="jankro-games" data-category="apps">
+      <!-- JANKRO Games Section -->
+      <section class="hub-section" id="jankro-games" data-category="jankro">
         <div class="section-header">
-          <h2 class="section-title"><span class="section-dot" style="background:#f5b82e"></span> Apps on the App Store</h2>
+          <h2 class="section-title"><span class="section-dot" style="background:#f5b82e"></span> JANKRO&trade; Games</h2>
           <a class="jankro-section-badge" href="https://apps.apple.com/us/developer/id1802021520" target="_blank" rel="noopener" aria-label="JANKRO games on the App Store">
             <img src="./jankro-trademark-color.png" alt="JANKRO">
             <span class="tm-mini" aria-hidden="true">TM</span>
@@ -144,6 +145,38 @@
             </div>
           </a>
 
+          <a class="link-card" href="https://apps.apple.com/us/app/jankro-farms/id6842275761" target="_blank" rel="noopener">
+            <div class="app-row">
+              <img class="app-icon" src="../jankro-farms/icon.png" alt="Jankro Farms app icon">
+              <div class="app-info">
+                <div class="app-title-row">
+                  <h3 class="card-title">Jankro<sup class="inline-tm">&trade;</sup> Farms</h3>
+                  <span class="new-badge">NEW</span>
+                </div>
+                <p class="card-desc">Start a farm in Jamaica &mdash; grow callaloo, sugar cane &amp; Scotch bonnet peppers, cook island dishes &amp; trade in the village.</p>
+                <div class="meta-chips">
+                  <span class="mini-tag">iPhone &amp; iPad</span>
+                  <span class="mini-tag">Offline Play</span>
+                  <span class="mini-tag">Free</span>
+                </div>
+              </div>
+              <span class="get-pill">GET</span>
+            </div>
+            <div class="shot-strip farm-shots" aria-hidden="true">
+              <img src="./farm_harvest.jpg" alt="" loading="lazy">
+              <img src="./farm_yard.jpg" alt="" loading="lazy">
+              <img src="./farm_village.jpg" alt="" loading="lazy">
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Separate Fitness & Utility Apps Section -->
+      <section class="hub-section" id="apps" data-category="apps">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-dot" style="background:#38bdf8"></span> Fitness &amp; Utility Apps</h2>
+        </div>
+        <div class="card-stack">
           <a class="link-card" href="https://apps.apple.com/us/app/interval-training-timer-x/id6743238856" target="_blank" rel="noopener">
             <div class="app-row">
               <img class="app-icon" src="../interval-timer-x/icon.png" alt="Interval Training Timer X app icon">
@@ -318,16 +351,27 @@
     // Category filter tabs
     const pills = document.querySelectorAll('.filter-pill');
     const sections = document.querySelectorAll('.hub-section');
-    pills.forEach((pill) => {
-      pill.addEventListener('click', () => {
-        const target = pill.dataset.filter;
-        pills.forEach((p) => p.classList.toggle('active', p === pill));
-        sections.forEach((sec) => {
-          const show = target === 'all' || sec.dataset.category === target;
-          sec.classList.toggle('hidden', !show);
-        });
+    function applyFilter(target) {
+      pills.forEach((p) => p.classList.toggle('active', p.dataset.filter === target));
+      sections.forEach((sec) => {
+        const show = target === 'all' || sec.dataset.category === target;
+        sec.classList.toggle('hidden', !show);
       });
+    }
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => applyFilter(pill.dataset.filter));
     });
+
+    // Ensure top JANKRO trademark jump always reveals and scrolls to JANKRO Games
+    const jankroJump = document.querySelector('.jankro-mark-link');
+    if (jankroJump) {
+      jankroJump.addEventListener('click', (e) => {
+        const gamesSection = document.getElementById('jankro-games');
+        if (gamesSection && gamesSection.classList.contains('hidden')) {
+          applyFilter('all');
+        }
+      });
+    }
 
     // Native Share / Copy fallback
     const shareBtn = document.getElementById('shareBtn');

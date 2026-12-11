@@ -312,6 +312,7 @@ body {
 /* Sections */
 .hub-section {
   margin-bottom: 1.55rem;
+  scroll-margin-top: 1rem;
   animation: fadeUp 0.28s ease both;
 }
 
@@ -540,7 +541,8 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.shot-strip.domino-shots img {
+.shot-strip.domino-shots img,
+.shot-strip.farm-shots img {
   object-position: center center;
 }
 
