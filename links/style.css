@@ -91,22 +91,61 @@ body {
   padding: 0.15rem 0.4rem 1.35rem;
 }
 
-.top-shield-wrap {
-  display: flex;
+.top-brands-wrap {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 195px));
   justify-content: center;
+  align-items: center;
+  gap: 1.1rem;
   margin: 0 auto 1.05rem;
 }
 
+.top-brand-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .top-shield-logo {
-  height: 118px;
+  height: 112px;
   width: auto;
   display: block;
   filter: drop-shadow(0 10px 26px rgba(24, 183, 108, 0.3));
 }
 
+.jankro-mark-link {
+  position: relative;
+  text-decoration: none;
+  padding: 0.35rem 0.2rem;
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.jankro-mark-link:hover {
+  transform: translateY(-2px) scale(1.02);
+}
+
+.top-jankro-logo {
+  width: 100%;
+  max-width: 186px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 8px 22px rgba(245, 184, 46, 0.22));
+}
+
+.tm-sup {
+  align-self: flex-start;
+  font-size: 0.56rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+  margin-left: 1px;
+  margin-top: 0.35rem;
+  opacity: 0.9;
+}
+
 .dual-logos {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 185px));
+  grid-template-columns: repeat(2, minmax(0, 195px));
   justify-content: center;
   align-items: start;
   gap: 1.1rem;
@@ -309,6 +348,47 @@ body {
   display: flex;
   align-items: center;
   gap: 0.45rem;
+}
+
+.jankro-section-badge {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 2px;
+  text-decoration: none;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(245, 184, 46, 0.08);
+  border: 1px solid rgba(245, 184, 46, 0.24);
+  transition: border-color 0.16s ease, background 0.16s ease, transform 0.16s ease;
+}
+
+.jankro-section-badge:hover {
+  background: rgba(245, 184, 46, 0.15);
+  border-color: rgba(245, 184, 46, 0.48);
+  transform: translateY(-1px);
+}
+
+.jankro-section-badge img {
+  height: 22px;
+  width: auto;
+  display: block;
+}
+
+.tm-mini {
+  font-size: 0.48rem;
+  font-weight: 800;
+  color: var(--gold);
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.inline-tm {
+  font-size: 0.62em;
+  font-weight: 700;
+  color: var(--gold);
+  margin-left: 1px;
+  vertical-align: super;
+  line-height: 0;
 }
 
 .section-dot {
@@ -726,6 +806,16 @@ body {
 @media (max-width: 440px) {
   body {
     padding: 0.95rem 0.8rem 3rem;
+  }
+  .top-shield-logo {
+    height: 96px;
+  }
+  .top-jankro-logo {
+    max-width: 152px;
+  }
+  .top-brands-wrap,
+  .dual-logos {
+    gap: 0.85rem;
   }
   .logo-frame {
     width: 106px;
