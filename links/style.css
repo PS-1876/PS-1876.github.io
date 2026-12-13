@@ -433,6 +433,58 @@ body {
   transform: scale(0.99);
 }
 
+/* Featured Jankro Studio Website Card */
+.link-card.featured-studio {
+  border-color: rgba(245, 184, 46, 0.3);
+  background: linear-gradient(135deg, rgba(24, 183, 108, 0.11), rgba(245, 184, 46, 0.08), rgba(18, 25, 36, 0.85));
+}
+
+.link-card.featured-studio:hover {
+  border-color: rgba(245, 184, 46, 0.58);
+}
+
+.studio-tile {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background: radial-gradient(circle at 50% 35%, #12261c, #080f0c);
+  border: 1px solid rgba(245, 184, 46, 0.32);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.studio-tile img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.studio-domain {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #fde68a;
+  background: rgba(245, 184, 46, 0.12);
+  border: 1px solid rgba(245, 184, 46, 0.28);
+  padding: 0.1rem 0.48rem;
+  border-radius: 999px;
+}
+
+.visit-pill {
+  border-color: rgba(245, 184, 46, 0.35);
+  color: #fde68a;
+  background: rgba(245, 184, 46, 0.12);
+}
+
+.link-card.featured-studio:hover .visit-pill {
+  background: var(--gold);
+  color: #070a0f;
+  border-color: var(--gold);
+}
+
 /* App Store Cards */
 .app-row {
   display: flex;
