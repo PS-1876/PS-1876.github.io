@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interval Timer X — Android Phone/Tablet Foreground Service Demo (FOREGROUND_SERVICE_MEDIA_PLAYBACK)</title>
+<meta name="description" content="Demonstration of Interval Timer X using FOREGROUND_SERVICE_MEDIA_PLAYBACK on Android phones and tablets for spoken voice/chime interval cues and live countdown notifications.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+header { background: linear-gradient(180deg, #1b1b1f 0%, #0c0c0e 100%); border-bottom-color: #ff5a1f; }
+header img.logo { width: 88px; border-radius: 20px; }
+header p.tag { color: #ffffff; font-size: 1.2rem; }
+nav a, a { color: #d9480f; }
+.video-box { display: flex; justify-content: center; margin: 1.5rem 0; background: #0c0f14; padding: 1.5rem; border-radius: 16px; }
+video { max-width: 380px; width: 100%; height: auto; border-radius: 16px; background: #000; }
+</style>
+</head>
+<body>
+<header>
+	<img class="logo" src="icon.png" alt="Interval Timer X app icon">
+	<p class="tag">Interval Timer X — Phone &amp; Tablet Foreground Service Demo</p>
+</header>
+<nav>
+	<a href="./">Support</a>
+	<a href="privacy.html">Privacy Policy</a>
+	<a href="phone-foreground-service-demo.mp4">Direct MP4</a>
+</nav>
+<main>
+	<h1>Phone &amp; Tablet Foreground Workout Service (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>)</h1>
+	<p>Demonstrates starting an active interval workout in Interval Timer X (<code>com.ps1876.intervaltimerx</code>), navigating to the Android Home screen and notification shade where <code>WorkoutForegroundService</code> displays a live ticking countdown notification (<em>Go · Round 1 of 3</em> with Pause &amp; Skip controls) while delivering spoken audio/chime cues in the background, and returning to the app with uninterrupted workout timing.</p>
+	<div class="video-box">
+		<video controls autoplay muted playsinline loop preload="auto" src="phone-foreground-service-demo.mp4">
+			Your browser does not support HTML5 video. <a href="phone-foreground-service-demo.mp4">Download phone-foreground-service-demo.mp4</a>.
+		</video>
+	</div>
+</main>
+</body>
+</html>
