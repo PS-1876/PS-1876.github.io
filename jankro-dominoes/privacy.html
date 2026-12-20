@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jankro Dominoes Privacy Policy</title>
-  <meta name="description" content="How Jankro Dominoes handles local saves, Apple Game Center multiplayer, StoreKit purchases, optional advertising, and your privacy choices.">
+  <meta name="description" content="How Jankro Dominoes handles local saves, cross-platform tables, global rankings, purchases, advertising, and your privacy choices.">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="yard.css">
@@ -20,16 +20,36 @@
   </nav>
   <main>
     <h1>Jankro Dominoes privacy policy</h1>
-    <p class="muted">Effective 9 December 2026 · S&amp;K Robinson LLC (iPhone, iPad &amp; Android)</p>
+    <p class="muted">Updated 19 December 2026 · S&amp;K Robinson LLC (iPhone, iPad &amp; Android)</p>
 
     <section>
       <h2>Local gameplay and preferences</h2>
-      <p>You can play Jankro Dominoes offline without creating an account. Your iPhone, iPad, or Android device stores your active local match, house-rule preferences, accessibility settings, lifetime game statistics, and unlocked cosmetics locally on your device. Deleting the app removes this local data from your device (subject to your own iOS or Android device backups).</p>
+      <p>You can play offline without creating an account. Your device stores your local game, rules, accessibility settings, statistics and unlocked cosmetics. Device backups may retain a copy. Uninstalling the game does not delete online results.</p>
     </section>
 
     <section>
-      <h2>Online multiplayer, Apple Game Center, and Google Play Games</h2>
-      <p>On iOS, Online Quick Match, friend invites, turn-based friend matches, leaderboards, and achievements use Apple’s <strong>Game Center</strong>. On Android, leaderboards and achievements use optional <strong>Google Play Games Services</strong>, and online table rooms and quick-match games exchange only encrypted domino match moves, chosen display alias, and the 12 preset quick-chat phrases over TLS — there is no free-text chat and no voice chat. Game Center is governed by <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> and Google Play Games is governed by <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+      <h2>Cross-platform tables and global wins</h2>
+      <p>Starting with version 1.6 on iPhone and iPad and version 1.4 on Android, you can choose to play together on a service we run on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. These tables use an encrypted connection. Cloudflare processes your connection address to deliver the service and limit repeated requests.</p>
+      <p>The game generates a random secret on your device and sends it to our service when you connect. The server uses a hash of the secret to recognize you, restore your seat and count your ranked wins. It stores the hash in game and ranking records. It does not store the secret itself. This player identity belongs to your installation. It does not require your real name, email, Game Center or Google Play Games account. The table service has no access to your payment details or advertising identifiers.</p>
+      <p>The server manages invite codes, seats, game rules, the board, hands, moves, turn deadlines and scores. Other players see your generated Yard player label, the board, moves, tile counts, scores and end-of-hand pip totals. Only you receive the faces of your unplayed tiles. The server forwards your choice of six preset chat phrases to connected players without saving the messages. There is no free-text or voice chat.</p>
+      <p>The global leaderboard shows the top players’ Yard labels and win totals across both platforms. Only completed public live sets that stay fully human count toward the rankings. Anyone using the leaderboard can see those entries. Private, turn-based and computer-assisted sets do not count.</p>
+    </section>
+
+    <section id="online-data">
+      <h2>How long we keep online data and how to delete it</h2>
+      <p>Waiting rooms and invite codes expire after five minutes or when play begins. We keep the current table so players can reconnect. Turn-based games allow up to 24 hours per turn. Private games without a timer expire after 24 hours of inactivity. We schedule table records for removal on expiry or within 24 hours of completion. We keep ranked win totals and their player identifiers until you delete them.</p>
+      <p>Delete your online player and global wins on the device you played on before uninstalling the game or clearing its data. The game excludes your secret from backups.</p>
+      <ul>
+        <li><strong>iPhone and iPad</strong> — Play Online → Cross-play → Delete online player → Delete</li>
+        <li><strong>Android</strong> — Play Online → Online privacy → Delete online player → Delete permanently</li>
+      </ul>
+      <p>The service removes your ranking and detaches your identity from your table. A game with other players may continue with a computer in your place. Your device clears the secret after confirmation. If you play online again, you start with a new identity and no prior wins. This does not delete local games, store purchases or separate platform records.</p>
+    </section>
+
+    <section>
+      <h2>Earlier versions and platform services</h2>
+      <p>On iPhone and iPad before version 1.6, Quick Match, invitations and turn-based matches use Apple’s Game Center. Game Center features use your player identifier and display name for invitations, matches, scores and achievements. On Android before version 1.4, online rooms exchange encrypted game moves, a chosen display alias and preset chat messages through messaging services over TLS. Earlier versions offer 12 preset chat phrases.</p>
+      <p>Platform scores and achievements are separate from the global leaderboard. See <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> for Game Center and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> for optional Google Play Games services.</p>
     </section>
 
     <section>
@@ -56,12 +76,12 @@
 
     <section>
       <h2>Support messages and this website</h2>
-      <p>If you email support, we receive your email address and whatever details you include solely to reply and resolve your issue. You may request deletion of a support email by writing from the same address. This website is hosted on GitHub Pages without tracking cookies or analytics scripts; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      <p>If you email support, we receive your email address and whatever details you include solely to reply and resolve your issue. You may request deletion of a support email by writing from the same address. This website is hosted on GitHub Pages without tracking cookies or analytics scripts. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
     </section>
 
     <section>
       <h2>Contact</h2>
-      <p>For privacy questions regarding Jankro Dominoes, contact S&amp;K Robinson LLC and include “Jankro Dominoes privacy” in the subject line:</p>
+      <p>For questions about your data or help with deletion, contact S&amp;K Robinson LLC with “Jankro Dominoes privacy” in the subject line. Please do not include secrets or invite codes.</p>
       <p class="contact"><a href="mailto:jankrorun.support@gmail.com?subject=Jankro%20Dominoes%20privacy">jankrorun.support@gmail.com</a></p>
     </section>
   </main>
