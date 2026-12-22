@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light dark;
+  --text: #1c1c1e;
+  --quiet: #5b5b62;
+  --page: #f5f5f9;
+  --card: #ffffff;
+  --line: #dedee6;
+  --accent: #4b45c6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f2f2f7;
+    --quiet: #b0b0ba;
+    --page: #111114;
+    --card: #1c1c21;
+    --line: #34343c;
+    --accent: #a9a5ff;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: break-word;
+}
+header, main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.25rem;
+  align-items: baseline;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+header .name { margin-right: auto; color: var(--text); font-weight: 700; text-decoration: none; }
+a { color: var(--accent); text-underline-offset: .15em; }
+a[aria-current] { color: var(--text); text-decoration: none; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+h1 { margin: 1rem 0 .25rem; font-size: 2rem; line-height: 1.2; }
+h2 { margin: 2.25rem 0 .5rem; font-size: 1.25rem; line-height: 1.3; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+.quiet { color: var(--quiet); }
+.card { margin: 1.5rem 0; padding: 1.1rem 1.25rem; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.card > :last-child { margin-bottom: 0; }
+details { border-bottom: 1px solid var(--line); }
+summary { padding: .8rem 0; font-weight: 600; cursor: pointer; }
+footer { padding-top: 2.5rem; padding-bottom: 3rem; color: var(--quiet); font-size: .9375rem; }
