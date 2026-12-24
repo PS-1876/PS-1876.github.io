@@ -6,7 +6,7 @@ Custom lightweight Linktree-style bio page optimized for TikTok and Instagram in
 
 ## Included Sections
 - **JANKRO™ Games (Apple App Store & Google Play):** Jankro™ Studio (`https://jankrostudio.com/`), Jankro™ Farms (iOS & Android), Jankro™ Dominoes (iOS & Android), Jankro™ Run (iOS & Android), Jankro™ Properties (Android), Jankro™ Patois Puzzle (Android) & Jankro™ Pitch (Android)
-- **Fitness & Utility Apps:** Interval Training Timer X (iOS)
+- **Productivity & Fitness Apps:** Day Genie (Android) & Interval Training Timer X (iOS)
 - **YouTube Channels:** Positive Skeptic Cyber News (`@1PositiveSkeptic`) & Dutty Johncrow (`@1DuttyJohncrow`)
 - **Jamaica AI Reports & GitHub:** Web editions + GitHub Markdown links for *Jamaica in the AI Race* and *Jamaica's National AI Policy Explorer: A Critique*
 - **Amazon Storefront & Curated Lists:** Positive Skeptic Storefront, Favorite Tech Items, and Highly Recommended General Items
