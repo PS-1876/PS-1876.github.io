@@ -10,9 +10,11 @@ Standalone mobile-first link-in-bio page dedicated strictly to **John 'Dutty' Jo
   - Jankro™ Farms (iOS & Android)
   - Jankro™ Dominoes (iOS & Android)
   - Jankro™ Run (iOS & Android)
+  - Jankro™ Mini Race (Android)
   - Jankro™ Properties (Android)
   - Jankro™ Patois Puzzle (Android)
   - Jankro™ Pitch (Android)
+- **Apps:** Patwa Keyboard: Jamaican (iOS & Android)
 - **YouTube Channel:** John 'Dutty' Johncrow (`@1DuttyJohncrow`)
 
 To add or update links later, edit [`index.html`](./index.html) and push to `main`.
