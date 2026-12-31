@@ -10,6 +10,8 @@ Standalone mobile-first link-in-bio page dedicated strictly to **John 'Dutty' Jo
   - Jankro™ Farms (iOS & Android)
   - Jankro™ Dominoes (iOS & Android)
   - Jankro™ Run (iOS & Android)
+  - Jankro™ Dominoes 3D (Android)
+  - Jankro™ Ludo (Android)
   - Jankro™ Mini Race (Android)
   - Jankro™ Properties (Android)
   - Jankro™ Patois Puzzle (Android)
